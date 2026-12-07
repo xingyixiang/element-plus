@@ -13,6 +13,7 @@ export interface SelectGroupContext {
   disabled: boolean
 }
 export interface SelectContext {
+  selectDisabled: boolean
   props: SelectProps
   states: SelectStates
   selectRef: HTMLElement | undefined
@@ -30,7 +31,6 @@ export type SelectStates = {
   selected: OptionBasic[]
   hoveringIndex: number
   inputHovering: boolean
-  selectionWidth: number
   collapseItemWidth: number
   previousQuery: string | null
   selectedLabel: string
@@ -60,6 +60,7 @@ export interface OptionExposed {
   handleMousedown: (event: MouseEvent) => void
   updateOption: (query: string) => void
   selectOptionClick: () => void
+  mouseMoveEventName: 'mousemove' | null
 }
 export type OptionPublicInstance = ComponentPublicInstance<
   OptionProps,

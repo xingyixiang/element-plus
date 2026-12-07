@@ -35,7 +35,9 @@
             ref="drawerRef"
             aria-modal="true"
             :aria-label="title || undefined"
-            :aria-labelledby="!title ? titleId : undefined"
+            :aria-labelledby="
+              !title && withHeader && !$slots.title ? titleId : undefined
+            "
             :aria-describedby="bodyId"
             v-bind="$attrs"
             :class="[
@@ -174,9 +176,5 @@ const penetrable = computed(() => props.modalPenetrable && !props.modal)
 
 defineExpose({
   handleClose,
-  /** @deprecated Will be removed after 2.14.0. */
-  afterEnter,
-  /** @deprecated Will be removed after 2.14.0. */
-  afterLeave,
 })
 </script>

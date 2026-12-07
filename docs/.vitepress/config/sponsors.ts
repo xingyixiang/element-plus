@@ -18,6 +18,13 @@ export const rightBigLogoSponsors: Sponsor[] = []
 
 export const rightLogoSmallSponsors: Sponsor[] = [
   {
+    name: 'UnAIMyText',
+    img: '/images/unaimytext.png',
+    imgL: '/images/unaimytext-l.png',
+    url: 'https://unaimytext.com',
+    slogan: 'Humanize AI Text',
+  },
+  {
     name: 'bit',
     img: '/images/bit.svg',
     imgL: '/images/bit-l.png',
